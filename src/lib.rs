@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-android-studio: Android Studio IDE model.
 //!
 //! Real implementation: projects, modules, validation.

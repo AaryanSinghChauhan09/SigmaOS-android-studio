@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-android-studio — CLI over the AndroidStudio entity store.
 //!
 //! Commands per entity (project (Project), module (Module)):
