@@ -1,6 +1,6 @@
 ---
 name: sigmaos-android-studio-maintenance
-description: Maintain SigmaOS-android-studio (system): Android Studio IDE model.
+description: "Maintain SigmaOS-android-studio (system): Android Studio IDE model."
 ---
 
 # SigmaOS-android-studio Maintenance & Parity Skill
