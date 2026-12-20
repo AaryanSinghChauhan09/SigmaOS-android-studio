@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Android Studio IDE model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-android-studio` · Version `0.1.0` · Kind `ide` · Category `Development Tools`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
