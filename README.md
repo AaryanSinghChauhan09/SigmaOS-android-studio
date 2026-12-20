@@ -1,6 +1,6 @@
 # SigmaOS-android-studio
 
-GitHub description is a placeholder; component scope remains unclassified.
+Android Studio IDE model.
 
 - **Category:** Development Tools
 - **Engine:** ide
