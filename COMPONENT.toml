@@ -7,7 +7,7 @@ description = "Android Studio IDE model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-android-studio"]
 depends_on = []
 
 [maturity]
