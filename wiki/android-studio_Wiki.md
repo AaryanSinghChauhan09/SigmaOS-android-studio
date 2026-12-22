@@ -4,7 +4,7 @@ Android Studio IDE model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-android-studio`
 - **Maturity:** Implemented
 - **Language:** rust
 
